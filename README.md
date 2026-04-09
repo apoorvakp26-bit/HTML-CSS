@@ -15,5 +15,5 @@
 
 ###  Connect with me:
 <p>
-  <a href=["https://linkedin.com/in/YOUR-LINK"](https://www.linkedin.com/in/apoorva-kp-a5578b303?utm_source=shar)>LinkedIn</a>
+  <a href=(https://www.linkedin.com/in/apoorva-kp-a5578b303?utm_source=shar)>LinkedIn</a>
 </p>
